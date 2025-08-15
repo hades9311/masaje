@@ -1,0 +1,7 @@
+
+#################entorno virtual esta en root
+activar entorno virtual :source masajes/bin/activate
+
+
+
+crearlo : python3 -m venv masajes
